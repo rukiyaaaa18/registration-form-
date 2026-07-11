@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body style="font-family: Arial, sans-serif; background-color: #f4f4f4; margin: 0; padding: 20px;">
+
+    <div style="max-width: 500px; margin: auto; background: white; padding: 25px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.2);">
+        
+        <h2 style="text-align: center; color: #2c3e50;">Student Registration Form</h2>
+
+        <form>
+
+            <label><b>Full Name</b></label><br>
+            <input type="text" placeholder="Enter your full name" required
+                   style="width:100%; padding:10px; margin:8px 0 15px; border:1px solid #ccc; border-radius:5px;">
+
+            <label><b>Email Address</b></label><br>
+            <input type="email" placeholder="Enter your email" required
+                   style="width:100%; padding:10px; margin:8px 0 15px; border:1px solid #ccc; border-radius:5px;">
+
+            <label><b>Phone Number</b></label><br>
+            <input type="tel" placeholder="Enter your phone number" required
+                   style="width:100%; padding:10px; margin:8px 0 15px; border:1px solid #ccc; border-radius:5px;">
+
+            <label><b>Date of Birth</b></label><br>
+            <input type="date" required
+                   style="width:100%; padding:10px; margin:8px 0 15px; border:1px solid #ccc; border-radius:5px;">
+
+            <label><b>Gender</b></label><br>
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+            <input type="radio" name="gender"> Other
+            <br><br>
+
+            <label><b>Course</b></label><br>
+            <select style="width:100%; padding:10px; margin:8px 0 15px; border:1px solid #ccc; border-radius:5px;">
+                <option>Select Course</option>
+                <option>BCA</option>
+                <option>B.Sc</option>
+                <option>B.Com</option>
+                <option>B.Tech</option>
+                <option>MCA</option>
+                <option>MBA</option>
+            </select>
+
+            <label><b>Address</b></label><br>
+            <textarea rows="4" placeholder="Enter your address"
+                      style="width:100%; padding:10px; margin:8px 0 15px; border:1px solid #ccc; border-radius:5px;"></textarea>
+
+            <label><b>Create Password</b></label><br>
+            <input type="password" placeholder="Enter password" required
+                   style="width:100%; padding:10px; margin:8px 0 15px; border:1px solid #ccc; border-radius:5px;">
+
+            <label><b>Confirm Password</b></label><br>
+            <input type="password" placeholder="Confirm password" required
+                   style="width:100%; padding:10px; margin:8px 0 20px; border:1px solid #ccc; border-radius:5px;">
+
+            <input type="submit" value="Register"
+                   style="width:100%; padding:12px; background:#28a745; color:white; border:none; border-radius:5px; font-size:16px; cursor:pointer;">
+
+            <input type="reset" value="Reset"
+                   style="width:100%; margin-top:10px; padding:12px; background:#dc3545; color:white; border:none; border-radius:5px; font-size:16px; cursor:pointer;">
+
+        </form>
+
+    </div>
+
+</body>
+</html>
